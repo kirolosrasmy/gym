@@ -1,0 +1,472 @@
+.hero{
+    width: 80%;
+    margin: auto;
+   
+}
+.container{
+    margin: auto;
+}
+.hero .container{
+  
+    padding-top: 60px;
+    
+}
+.hero .container .hero_content{
+    width: 48%;
+    padding: 25px;
+          display: inline-block;
+}
+
+.hero .container .hero_content h1{
+    font-size: 70px;
+    margin: 0;
+}
+.hero .container .hero_content p{
+    font-size: 25px;
+    color: gray;
+}
+.hero .container .hero_content .bt1{
+    background-color: black;
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: 20px 30px;
+   font-size: 20px;
+}
+
+ .hero .container .hero_content .bt2{
+        background-color: transparent;
+        color: gray;
+        padding: 20px 30px;
+        border-radius: 7px;
+        font-size: 20px;  
+ }
+.hero .container .hero_image {
+width: 35%;
+   display: inline-block;
+}
+
+.hero .container .hero_image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.why-choose-us{
+    width: 80%;
+    margin: auto;
+
+}
+.why-choose-us .container{
+    padding-top: 100px;
+   margin: auto;
+}
+.why-choose-us .container .title{
+    text-align: center;
+}
+
+.why-choose-us .container .title h2  {font-size: 50px;
+}
+
+.why-choose-us .container .title p{
+    font-size: 20px;
+    color: rgb(108, 106, 106);
+}
+
+
+.why-choose-us .container .benefit-cards .card{
+    text-align: center;
+    width: 29%;
+    border-radius: 25px;
+    float: left;
+    overflow: auto;
+    margin:20px;
+    padding:5px;
+}
+.benefit-cards .backg {
+    background-color: #DBEAFE;
+}
+.benefit-cards .backg2 {
+    background-color: #D0FAE5;
+}
+.benefit-cards .backg3 {
+    background-color: #F3E8FF;
+}
+
+.card .Box{
+    width:65px;
+    height: 65px;
+    border-radius: 15px;
+    background-color: #155DFC;
+    margin: auto;
+    margin-top: 30px;
+    overflow: auto;
+}
+.card .inBox{
+    width: 35px;
+    height: 35px;
+    border-radius: 5px;
+    background-color: white;
+margin: auto;
+margin-top: 15px;
+}
+.benefit-cards .card h3{
+    font-size: 25px;
+
+    
+}
+
+.benefit-cards .card p{
+    font-size: 16px;
+    color: #555659;
+}
+
+
+
+
+
+.benefit-cards .card  .Box2{
+    width:65px;
+    height: 65px;
+    border-radius: 15px;
+    background-color: #009966;
+    margin: auto;
+    margin-top: 30px;
+    overflow: auto;
+}
+.benefit-cards .card  .inBox2{
+    width: 35px;
+    height: 35px;
+    border-radius: 17.5px;
+    background-color: white;
+margin: auto;
+margin-top: 15px;
+}
+
+
+
+
+
+
+
+.benefit-cards .card  .Box3 {
+    width:65px;
+    height: 65px;
+    border-radius: 15px;
+    background-color:#9810FA;
+    margin: auto;
+    margin-top: 30px;
+    overflow: auto;
+}
+.benefit-cards .card .inBox3{
+    width: 35px;
+    height: 35px;
+    border-radius: 5px;
+    background-color: white;
+margin: auto;
+margin-top: 15px;
+}
+
+
+.clear{
+    clear: both;
+}
+
+.more-benefits{
+    width: 80%;
+    margin: 30px 0 0 15px;
+    
+}
+
+.more-benefits .image {
+    width: 49%;
+float: left;
+
+}
+
+.more-benefits .image  img {
+    width: 100%;
+    border-radius: 15px;
+    
+}
+
+.more-benefits .content {
+   
+    float: left;
+    width: 49%;
+padding-left: 15px;
+}
+.more-benefits .content .G1 {
+    border-left: 4px black solid;
+    padding-left: 15px;
+}
+.more-benefits .content .G2 {
+    border-left: 4px black solid;
+    padding-left: 15px;
+}
+.more-benefits .content .G3 {
+    border-left: 4px black solid;
+    padding-left: 15px;
+}
+.content .sizef{
+    font-size: 20px;
+}
+
+.testimonials {
+    width: 80%;
+    margin: auto;
+    padding-top: 100px;
+}
+.testimonials .title {
+    text-align: center;
+}
+.title h2{
+    font-size: 50px;
+    margin: 0;
+}
+ .title p{
+    font-size: 20px;
+    margin: 0;
+    padding-bottom: 35px;
+}
+
+.testimonials .container .reviews .card{
+    width: 28%;
+    background-color: #EFF6FF;
+   border-radius: 15px ;
+   border: #DBEAFD solid 2px ;
+   padding-top: 25px;
+   padding-left: 25px;
+   float: left;
+   margin-right: 20px;
+   padding-bottom: 20px;
+}
+.testimonials .container .reviews .card .card-header .author-info  {
+    margin: 0;
+   padding-left: 100px;
+   padding-top:10px ;
+   font-size: 25px;
+}
+.testimonials .container .reviews .card .card-body {
+    margin: 0;
+    padding-left: 100px;
+   padding-top:10px ;
+   font-size: 18px;
+   color: gray;
+  
+}
+.testimonials .container .reviews .card .card-header .author-info p{
+     font-size: 17px;
+    color: rgb(93, 86, 86);
+    margin: 0;
+}
+.testimonials .container .reviews .card .card-header img {
+    width: 75px;
+    border-radius: 50px;
+    float: left;
+
+}
+.testimonials .container .reviews .card.backgi {
+    background-color: #EFF6FF;
+}
+
+.testimonials .container .reviews .card.backgii {
+    background-color: #ECFDF5;
+}
+
+.testimonials .container .reviews .card.backgiii {
+    background-color:#FAF5FF;
+}
+
+.statistics{
+    width: 80%;             
+    margin: 50px 0px 50px 15px;          
+    padding: 25px 75px 25px 90px;
+    background-color: #F1F5F9;
+    border: #b1c7e2 2px solid;
+    border-radius: 15px;
+    overflow: auto;
+
+}
+
+.stat{
+    float: left;
+    width: 25%;                 
+    text-align: center;
+}
+
+.stat h2{
+    font-size: 40px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.stat p{
+    color: #555;
+    margin-top: 10px;
+}
+
+.clear{
+    clear: both;
+}
+
+.membership-form{
+    padding: 80px 0;
+}
+
+.membership-form .container{
+    width: 70%;
+    margin: auto;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title p{
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+form{
+    
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.form-group{
+    overflow: hidden;
+}
+
+.first-name,
+.last-name{
+    width: 48%;
+    float: left;
+}
+
+.first-name{
+    margin-right: 4%;
+}
+.email .phone
+.membership, .fitness-goals{
+    margin-top: 20px;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+
+}
+
+input,select,textarea{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+textarea{
+    height: 100px;
+   
+}
+
+button{
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    
+}
+
+
+.terms{
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+    color: #6b7280;
+}
+
+.footer {
+    width: 100%;
+    background-color: #0F1C2E;
+    color: #d6d6d6;
+    padding: 60px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer .container {
+    width: 80%;
+    margin: auto;
+}
+
+.footer .content {
+    display: inline;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+}
+
+.footer-info {
+    width: 33%;
+}
+
+.footer-info h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.footer-info p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.quick-links {
+    width: 33%;
+}
+
+.quick-links h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.quick-links p {
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.quick-links p:hover {
+    color: white;
+}
+
+.contact-info {
+    width: 33%;
+    color: #d6d6d6;
+}
+
+.contact-info h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.footer hr {
+    border: 0;
+    border-top: 1px solid #233044;
+    margin: 40px 0 20px 0;
+}
+
+.footer .copyright {
+    text-align: left;
+    font-size: 14px;
+    color: #9ba3b5;
+}
